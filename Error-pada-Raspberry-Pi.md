@@ -23,38 +23,35 @@ Kemungkinan ada 2 masalah, di raspberry pi atau di SSH Client dari Laptop yang m
 solusi kalo masalah dari raspberry pi,
 I have tried to set the locale via:
 
-export LC_ALL=en_GB
-export LANGUAGE=en_GB
+    export LC_ALL=en_GB
+    export LANGUAGE=en_GB
 
 
 or putting this directly into /etc/environment
 
-LANGUAGE = en_GB
-LC_ALL = en_GB
-LANG = en_GB
-LC_TYPE = en_GB
+    LANGUAGE = en_GB
+    LC_ALL = en_GB
+    LANG = en_GB
+    LC_TYPE = en_GB
 
 
 or trying:
 
-CODE: SELECT ALL
-apt-get install locales-all
+    apt-get install locales-all
 
 
 or
 
-CODE: SELECT ALL
-dpkg-reconfigure locales
+    dpkg-reconfigure locales
 
 
 solusi jika karena SSH Client
-'''
-Does this problem happen if you are using a particular program on the RPi, or is it when you use SSH from another computer?
 
-If it happens when using SSH, this is a fault on the SSH client, not the RPi. For example using an Ubuntu machine as the SSH client will cause this problem.
-
-To fix this SSH problem, edit the file /etc/ssh/ssh_config on the SSH client (not the RPi) and remove the line
-SendEnv LANG LC_*
-
-This stops the client sending invalid locale information to the RPi.
-'''
+>Does this problem happen if you are using a particular program on the RPi, or is it when you use SSH from >another computer?
+>
+>If it happens when using SSH, this is a fault on the SSH client, not the RPi. For example using an Ubuntu >machine as the SSH client will cause this problem.
+>
+>To fix this SSH problem, edit the file /etc/ssh/ssh_config on the SSH client (not the RPi) and remove the line
+>SendEnv LANG LC_*
+>
+>This stops the client sending invalid locale information to the RPi.
