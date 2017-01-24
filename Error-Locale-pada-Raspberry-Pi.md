@@ -1,8 +1,8 @@
 Error saat mendapatkan
 
-Can't set locale; make sure $LC_* and $LANG are correct!
-perl: warning: Setting locale failed.
-perl: warning: Please check that your locale settings:
+___Can't set locale; make sure $LC_* and $LANG are correct!
+___perl: warning: Setting locale failed.
+___perl: warning: Please check that your locale settings:
 	LANGUAGE = (unset),
 	LC_ALL = (unset),
 	LC_TIME = "id_ID.UTF-8",
