@@ -16,6 +16,36 @@ sudo apt-get install dh-autoreconf
 <br>
 2. Buat overlay untuk driver MRF24J40. File <a href="#">ada disini</a>.<br>
 
+```
+/dts-v1/;
+/plugin/;
+
+/ {
+        compatible = "brcm,bcm2835", "brcm,bcm2836", "brcm,bcm2708", "brcm,bcm2709";
+
+        fragment@0 {
+                target = <&spi0>;
+                __overlay__ {
+                        #address-cells = <1>;
+                        #size-cells = <0>;
+                        status = "okay";
+
+                        mrf24j40@0 {
+                                status = "okay";
+                                compatible = "mrf24j40";
+                                spi-max-frequency = <5000000>;
+                                reg = <1>;
+                                interrupts = <22 8>;
+                                interrupt-parent = <&gpio>;
+                        };
+
+                        spidev@0 {
+                                status = "disabled";
+                        };
+                };
+        };
+};
+```
 <br>
 3. Compile overlay itu dengan device tree compiler (dtc)<br>
 ```
