@@ -56,7 +56,10 @@ Sejak raspbian versi berapa gitu, overlay udah ga pake kata "-overlay" lagi, dan
 
 <br>
 4. Pindahin file mrf24j40.dtbo ke /boot/overlays<br>
-
+4.5 Aktfkan module mrf24j40.dtbo dengan cara menambahkan line berikut pada /boot/config.txt <br>
+```
+dtoverlay=mrf24j40
+```
 <br>
 5. Dapatkan program wpan-tools dari <a>https://github.com/linux-wpan/wpan-tools</a><br>
 
