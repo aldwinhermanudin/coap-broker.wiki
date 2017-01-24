@@ -1,7 +1,7 @@
 Error saat mendapatkan
 
-___Can't set locale; make sure $LC_* and $LANG are correct!
-___perl: warning: Setting locale failed.
+*** Can't set locale; make sure $LC_* and $LANG are correct!
+*** perl: warning: Setting locale failed.
 ___perl: warning: Please check that your locale settings:
 	LANGUAGE = (unset),
 	LC_ALL = (unset),
