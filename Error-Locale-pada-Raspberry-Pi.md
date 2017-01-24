@@ -1,8 +1,8 @@
 Error saat mendapatkan
 
-*** Can't set locale; make sure $LC_* and $LANG are correct!
-*** perl: warning: Setting locale failed.
-___perl: warning: Please check that your locale settings:
+Can't set locale; make sure $LC_* and $LANG are correct!
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
 	LANGUAGE = (unset),
 	LC_ALL = (unset),
 	LC_TIME = "id_ID.UTF-8",
@@ -19,9 +19,10 @@ ___perl: warning: Please check that your locale settings:
 perl: warning: Falling back to a fallback locale ("en_GB.UTF-8").
 locale: Cannot set LC_ALL to default locale: No such file or directory
 
+
 Kemungkinan ada 2 masalah, di raspberry pi atau di SSH Client dari Laptop yang melakukan SSH.
 solusi kalo masalah dari raspberry pi,
-I have tried to set the locale via:
+Set locale dengan cara :
 
     export LC_ALL=en_GB
     export LANGUAGE=en_GB
