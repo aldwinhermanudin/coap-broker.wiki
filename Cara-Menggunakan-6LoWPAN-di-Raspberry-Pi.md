@@ -109,6 +109,17 @@ ip link set lowpan0 up
 ```
 sudo ifconfig lowpan0 inet6 add fe80::1:2/64
 ```
+
+16.5 All in one command. Biar tinggal copas di terminal
+```
+sudo su
+iwpan dev wpan0 set pan_id 0xbeef
+iwpan dev wpan0 set short_addr 0x002
+ip link add link wpan0 name lowpan0 type lowpan
+ip link set wpan0 up
+ip link set lowpan0 up
+ifconfig lowpan0 inet6 add fe80::1:2/64
+```
 itu IP sama subnet masknya cuma contoh<br>
 17. Nah di device satu lagi, lakukan hal yang sama kecuali short address dan IP address yang harus dibedakan.<br>
 <br>
