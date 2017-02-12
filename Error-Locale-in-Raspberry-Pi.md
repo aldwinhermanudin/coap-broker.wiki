@@ -1,4 +1,4 @@
-Error saat when
+Error when
 
 Can't set locale; make sure $LC_* and $LANG are correct!
 perl: warning: Setting locale failed.
