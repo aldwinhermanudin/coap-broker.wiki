@@ -10,3 +10,9 @@
     tshark -i lowpan0 -f ip6 -w outlog.pcap
 
 + -w, indicates the output file name.
+
+###Executing command with interval
+    
+    watch -n1 mosquitto_pub -h fe80::1:2%lowpan0 -t test/test2 -m "lalali"
+
+will execute mosquitto_pub with it's parameter every one second
