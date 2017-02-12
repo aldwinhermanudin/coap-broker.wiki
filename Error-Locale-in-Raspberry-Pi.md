@@ -1,4 +1,4 @@
-Error saat mendapatkan
+Error saat when
 
 Can't set locale; make sure $LC_* and $LANG are correct!
 perl: warning: Setting locale failed.
@@ -20,9 +20,10 @@ perl: warning: Falling back to a fallback locale ("en_GB.UTF-8").
 locale: Cannot set LC_ALL to default locale: No such file or directory
 
 
-Kemungkinan ada 2 masalah, di raspberry pi atau di SSH Client dari Laptop yang melakukan SSH.
-solusi kalo masalah dari raspberry pi,
-Set locale dengan cara :
+There are 2 possible problem, caused by the Raspberry Pi itself or the SSH Client that connects to it.
+
+The solution if (you think) it caused by the rpi.
+Set locale by :
 
     export LC_ALL=en_GB
     export LANGUAGE=en_GB
@@ -46,7 +47,7 @@ or
     dpkg-reconfigure locales
 
 
-solusi jika karena SSH Client
+solution if (you think) caused by the SSH Client
 
 >Does this problem happen if you are using a particular program on the RPi, or is it when you use SSH from >another computer?
 >
