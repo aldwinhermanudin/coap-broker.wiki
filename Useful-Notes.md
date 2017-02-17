@@ -16,3 +16,13 @@
     watch -n1 mosquitto_pub -h fe80::1:2%lowpan0 -t test/test2 -m "lalali"
 
 will execute mosquitto_pub with it's parameter every one second
+
+###Notes on installing libcoap
+    
+after installing libcoap. When trying to execute example binary, there is a possibility you will occur error at loading shared libraries,
+    
+    coap-client: error while loading shared libraries: libcoap-1.so.0: cannot open shared object file: No such file or directory
+
+fix this by adding library path to the linux environment by executing
+
+    export LD_LIBRARY_PATH=/usr/local/lib
