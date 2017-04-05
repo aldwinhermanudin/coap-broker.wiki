@@ -1,5 +1,3 @@
-## How to Build OpenCV 3.2 on Ubuntu 16.04
-
 In Ubuntu 16.04, install the dependencies first and then build the OpenCV 3.2 from source. 
 
 ```
@@ -38,4 +36,4 @@ While you are in the build directory, execute these commands:
 
 Fill in the text as required to give the description and the package name. This will create the OpenCV 3.1 package that has a modern install/uninstall option.
 
-    source: https://github.com/BVLC/caffe/wiki/OpenCV-3.1-Installation-Guide-on-Ubuntu-16.04
+acknowledgement : https://github.com/BVLC/caffe/wiki/OpenCV-3.1-Installation-Guide-on-Ubuntu-16.04
