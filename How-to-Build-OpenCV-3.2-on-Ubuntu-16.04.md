@@ -15,8 +15,8 @@ Enter the unpacked directory. Execute:
 
 This completes the build procedure of OpenCV 3.1. (http://docs.opencv.org/3.1.0/d7/d9f/tutorial_linux_install.html)
 
-
-## (Preferred) Installation Using `make`
+## Installation
+### (Preferred) Using `make`
 Execute the following:
 
     sudo make install
