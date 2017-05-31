@@ -132,7 +132,9 @@ ip link set wpan0 up
 ip link set lowpan0 up
 ifconfig lowpan0 inet6 add fe80::1:2/64
 ```
-itu IP sama subnet masknya cuma contoh<br>
+
+itu IP sama subnet masknya cuma contoh
+
 17. Nah di device satu lagi, lakukan hal yang sama kecuali short address dan IP address yang harus dibedakan.
 
 18. Trus coba ping dengan:
