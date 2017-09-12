@@ -1,3 +1,6 @@
+INTRODUCTION
+============
+
 Before building the CoAP Broker make sure the following components are installed correctly. For both libcoap and Paho MQTT C library that are used at the time of development are provided in the folder misc/library of this repository,
 
     libcoap
