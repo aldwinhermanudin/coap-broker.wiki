@@ -10,7 +10,9 @@ BUILDING
 1) create folder build (if not already) and run cmake in that folder
 
     mkdir build
+  
     cd build
+    
     cmake ..
 
 2) run make to build CoAP Broker
