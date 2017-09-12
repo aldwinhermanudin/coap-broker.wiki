@@ -26,9 +26,9 @@ RUNNING
 
 There are 4 available arguements in CoAP Broker.
 
-    **-v** used for verbosity. The higher the number, the more verbose.
-    **-h** display the help information
-    **-e** enables mqtt-bridge and or CoAP Resource Directory
+    -v used for verbosity. The higher the number, the more verbose.
+    -h display the help information
+    -e enables mqtt-bridge and or CoAP Resource Directory
 
 For example
 
